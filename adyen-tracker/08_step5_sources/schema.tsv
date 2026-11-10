@@ -1,0 +1,82 @@
+key	label	kind	unit
+bs_ppe	Property, plant and equipment	stock	EUR k
+bs_rou	Right-of-use assets	stock	EUR k
+bs_intangibles	Intangible assets (incl. goodwill)	stock	EUR k
+bs_dta	Deferred tax assets	stock	EUR k
+bs_contract_assets_nc	Contract assets, non-current	stock	EUR k
+bs_other_nc_assets	Other non-current assets (everything else non-current)	stock	EUR k
+bs_total_nc_assets	Total non-current assets	stock	EUR k
+bs_inventories	Inventories	stock	EUR k
+bs_receivables	Trade and other receivables	stock	EUR k
+bs_contract_assets_c	Contract assets, current	stock	EUR k
+bs_current_tax_assets	Current tax assets	stock	EUR k
+bs_other_current_assets	Other current assets (prepaid, other financial assets, anything else current except cash)	stock	EUR k
+bs_cash	Cash and cash equivalents	stock	EUR k
+bs_total_current_assets	Total current assets	stock	EUR k
+bs_total_assets	Total assets	stock	EUR k
+bs_share_capital	Share capital	stock	EUR k
+bs_share_premium	Share premium	stock	EUR k
+bs_retained_earnings	Retained earnings (incl. result for the period)	stock	EUR k
+bs_other_reserves	Other reserves (translation, share-based payment, treasury shares, anything else in equity)	stock	EUR k
+bs_total_equity	Total equity	stock	EUR k
+bs_lease_nc	Lease liabilities, non-current	stock	EUR k
+bs_borrowings_nc	Borrowings, non-current	stock	EUR k
+bs_dtl	Deferred tax liabilities	stock	EUR k
+bs_other_nc_liab	Other non-current liabilities (provisions, anything else)	stock	EUR k
+bs_total_nc_liab	Total non-current liabilities	stock	EUR k
+bs_payables_merchants	Payables to merchants	stock	EUR k
+bs_trade_other_payables	Trade and other payables (excl. merchants)	stock	EUR k
+bs_lease_c	Lease liabilities, current	stock	EUR k
+bs_borrowings_c	Borrowings / overdrafts, current	stock	EUR k
+bs_current_tax_liab	Current tax liabilities	stock	EUR k
+bs_other_c_liab	Other current liabilities (provisions, contract liabilities, anything else)	stock	EUR k
+bs_total_c_liab	Total current liabilities	stock	EUR k
+bs_total_liab	Total liabilities	stock	EUR k
+bs_total_equity_liab	Total equity and liabilities	stock	EUR k
+bs_cash_central_banks	Memo: cash at central banks	stock	EUR k
+bs_cash_other_banks	Memo: cash at other banks / other cash	stock	EUR k
+bs_restricted_cash	Memo: restricted cash	stock	EUR k
+bs_shares_outstanding	Shares outstanding at period end	stock	number
+bs_treasury_shares	Treasury shares at period end	stock	number
+cf_pbt	Profit before tax	flow	EUR k
+cf_da	Depreciation and amortisation	flow	EUR k
+cf_sbc	Share-based payments	flow	EUR k
+cf_net_finance	Net finance result and other non-cash adjustments (combine)	flow	EUR k
+cf_wc_receivables	Change in receivables (incl. contract assets/inventories)	flow	EUR k
+cf_wc_payables	Change in payables (excl. merchants)	flow	EUR k
+cf_wc_merchants	Change in payables to merchants	flow	EUR k
+cf_wc_other	Other working capital and other operating items	flow	EUR k
+cf_interest_paid	Interest paid	flow	EUR k
+cf_interest_received	Interest received	flow	EUR k
+cf_tax_paid	Income tax paid	flow	EUR k
+cf_operating	Net cash from operating activities	flow	EUR k
+cf_purchase_ppe	Purchase of property, plant and equipment (as in cash flow statement, incl. POS rental terminals)	flow	EUR k
+cf_purchase_intangibles	Purchase of / investment in intangible assets (incl. capitalised development)	flow	EUR k
+cf_acquisitions	Acquisitions / prepaid consideration, net of cash	flow	EUR k
+cf_other_investing	Other investing	flow	EUR k
+cf_investing	Net cash from investing activities	flow	EUR k
+cf_lease_payments	Repayment of lease liabilities (principal + interest if shown together)	flow	EUR k
+cf_borrowings	Proceeds from / repayment of borrowings (net)	flow	EUR k
+cf_share_issuance	Proceeds from issue of shares / exercise of options	flow	EUR k
+cf_dividends	Dividends paid	flow	EUR k
+cf_treasury	Purchase / sale of treasury shares	flow	EUR k
+cf_other_financing	Other financing	flow	EUR k
+cf_financing	Net cash from financing activities	flow	EUR k
+cf_net_change	Net change in cash and cash equivalents	flow	EUR k
+cf_fx	Effect of exchange rate changes on cash	flow	EUR k
+cf_cash_open	Cash and cash equivalents at start of period	stock	EUR k
+cf_cash_close	Cash and cash equivalents at end of period	stock	EUR k
+eps_basic	Earnings per share, basic	flow	EUR per share
+eps_diluted	Earnings per share, diluted	flow	EUR per share
+shares_wtd_basic	Weighted average shares, basic	flow	number
+shares_wtd_diluted	Weighted average shares, diluted	flow	number
+tax_current	Income tax: current	flow	EUR k
+tax_deferred	Income tax: deferred	flow	EUR k
+tax_etr	Effective tax rate (as printed)	flow	%
+rev_point_in_time	Net/gross revenue recognised at a point in time	flow	EUR k
+rev_over_time	Revenue recognised over time	flow	EUR k
+da_ppe	Depreciation of plant and equipment	flow	EUR k
+da_rou	Depreciation of right-of-use assets	flow	EUR k
+da_intangibles	Amortisation of intangible assets	flow	EUR k
+oci_translation	OCI: currency translation differences	flow	EUR k
+oci_total	Total comprehensive income for the period	flow	EUR k

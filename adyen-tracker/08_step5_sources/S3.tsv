@@ -1,0 +1,82 @@
+key	H1-24	H2-24	H1-25	H2-25	H1-26	source
+bs_ppe	180154	207941	215971	251311	276739	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_rou	206885	200198	218097	217668	368171	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_intangibles	8667	8500	8396	7501	6984	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_dta	105176	105056	91642	83652	79963	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_contract_assets_nc	13278	5959	3677	3049	3779	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_other_nc_assets	15260	9486	9380	3865	16677	Other financial assets at FVPL
+bs_total_nc_assets	529420	537140	547163	567046	752313	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_inventories	87171	99848	66949	76959	49671	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_receivables	699360	790916	772400	778690	848386	sum of Receivables from merchants and FIs + Trade and other receivables
+bs_contract_assets_c						Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_current_tax_assets	9098	8433	3781	6625	15327	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_other_current_assets	19667	23912	28405	30128	665594	Other fin. assets at amortized cost (+ H1-26 Prepaid acquisition consideration 655,214)
+bs_cash	8735272	9965030	12520708	10797401	12392812	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_total_current_assets	9550568	10888139	13392243	11689803	13971790	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_total_assets	10079988	11425279	13939406	12256849	14724103	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_share_capital	311	315	315	315	316	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_share_premium	417923	585331	614925	656873	695304	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_retained_earnings	3005348	3518606	4000199	4580956	5126404	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_other_reserves	152195	127272	59661	47283	86744	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_total_equity	3575777	4231524	4675100	5285427	5908768	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_lease_nc	179768	173321	191470	183269	338307	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_borrowings_nc						Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_dtl	2600	801	931	624	655	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_other_nc_liab	3047	1936	1090	171	0	Derivative liabilities (H1-24 only) + cash-settled SBP plan
+bs_total_nc_liab	185415	176058	193491	184064	338962	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_payables_merchants	6024817	6684721	8734555	6371815	8097373	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_trade_other_payables	186649	254138	254125	285208	260797	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_lease_c	51881	54935	56070	69097	71056	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_borrowings_c						Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_current_tax_liab	55449	23903	26065	61238	47147	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_other_c_liab						Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_total_c_liab	6318796	7017697	9070815	6787358	8476373	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_total_liab	6504211	7193755	9264306	6971422	8815335	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_total_equity_liab	10079988	11425279	13939406	12256849	14724103	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_cash_central_banks	6402979	7049816	8997850	7772324	9106305	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_cash_other_banks	2332293	2915214	3522858	3025077	3286507	Balance sheet/notes: H1-24 letter p25,41; H2-24 p28,38; H1-25 p29,45; H2-25 p29,38; H1-26 p19,35 (image read)
+bs_restricted_cash	106339	233157	102503	372415	330858	H1-24/H1-25: other banks only (letters note 9); H2-24 112,638+120,519 as restated in H2-25 letter note 4; H2-25 189,065+183,350; H1-26 145,114+185,744
+bs_shares_outstanding	31056552	31485187	31508146	31536692	31566677	note 7 / capital management
+bs_treasury_shares						none disclosed
+cf_pbt	541571	685159	633475	760508	720006	Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_da	49243	55221	60910	74937	77196	Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_sbc	17964	16822	18664	23708	29596	Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_net_finance	-170220	-175076	-157712	-139899	-163734	sum of interest income/expense, finance income/expense, other financial results, other income/expense adjustments
+cf_wc_receivables	-57535	-103501	60210	-25133	-41458	inventories + trade & other receivables + receivables from merchants/FIs
+cf_wc_payables	17848	59866	-5516	36635	-20584	Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_wc_merchants	53585	665494	2049834	-2362740	1725558	Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_wc_other	10901	7839	1324	-285	-299	amortization/additions of contract assets + cash-settled SBP adjustment
+cf_interest_paid	-13886	-12854	-10518	-9182	-10364	interest expense paid + finance expense paid
+cf_interest_received	190005	186873	143233	142297	153525	interest income received + finance income received
+cf_tax_paid	-129958	-190585	-132092	-132236	-188512	Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_operating	509518	1195257	2661812	-1631389	2280929	Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_purchase_ppe	-40790	-57430	-45755	-77906	-68394	cash-flow statement figure (incl. POS rental terminals); differs from CapEx non-IFRS in H2-24, H2-25, H1-26
+cf_purchase_intangibles	-1500	-1529	-1500	-632	-1050	Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_acquisitions	0	0	0	0	-655214	H1-26: Prepaid acquisition consideration (Talon.One/Orb) printed (655,214)
+cf_other_investing	-19146	1772	162	-3908	10754	redemption/purchase of other fin. assets at FVPL and amortized cost (net)
+cf_investing	-61436	-57187	-47093	-82446	-713904	Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_lease_payments	-20222	-21186	-21975	-25645	-24125	Lease payments (H1-25, H1-26 labelled excluding interest)
+cf_borrowings						Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_share_issuance	7549	104457	9205	10531	13044	Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_dividends						Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_treasury						Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_other_financing						Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_financing	-12673	83271	-12770	-15114	-11081	Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_net_change	435409	1221341	2601949	-1728949	1555944	Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_fx	-7119	8417	-46271	5642	39467	Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+cf_cash_open	8306982	8735272	9965030	12520708	10797401	incl. bank overdrafts (none)
+cf_cash_close	8735272	9965030	12520708	10797401	12392812	Cash flow: H1-24 letter p29; H2-24 p32; H1-25 p32; H2-25 p32; H1-26 p22 (image read)
+eps_basic	13.19	16.55	15.27	18.46	17.24	IS/notes: letters H1-24 p24,38,44; H2-24 p27,34-40; H1-25 p27,38-48; H2-25 p27,34-40; H1-26 p18,25,32,38
+eps_diluted	13.15	16.49	15.22	18.40	17.18	IS/notes: letters H1-24 p24,38,44; H2-24 p27,34-40; H1-25 p27,38-48; H2-25 p27,34-40; H1-26 p18,25,32,38
+shares_wtd_basic	31047697	31160219	31497435	31511461	31552696	EPS note
+shares_wtd_diluted	31153833	31263983	31596303	31610806	31672438	IS/notes: letters H1-24 p24,38,44; H2-24 p27,34-40; H1-25 p27,38-48; H2-25 p27,34-40; H1-26 p18,25,32,38
+tax_current	131312		153118		182024	positive = expense as printed in tax note; H2 not printed in H2 letters
+tax_deferred	645		-606		-6081	(income) printed negative
+tax_etr	24.37		24.08		24.44	H2 ETR not printed in H2 letters
+rev_point_in_time	1020656	1187993	1224588	1399339	1431782	revenue from contracts with customers (non-interest revenue, gross) by timing
+rev_over_time	8434	8518	11236	11734	13540	IS/notes: letters H1-24 p24,38,44; H2-24 p27,34-40; H1-25 p27,38-48; H2-25 p27,34-40; H1-26 p18,25,32,38
+da_ppe	25624	29477	33802	42182	45610	CF adjustment lines (note 11), shown positive; IS A&D differs by 1 in H2-24, H2-25, H1-26 (rounding)
+da_rou	22030	24046	25504	31229	30019	IS/notes: letters H1-24 p24,38,44; H2-24 p27,34-40; H1-25 p27,38-48; H2-25 p27,34-40; H1-26 p18,25,32,38
+da_intangibles	1589	1697	1604	1527	1566	IS/notes: letters H1-24 p24,38,44; H2-24 p27,34-40; H1-25 p27,38-48; H2-25 p27,34-40; H1-26 p18,25,32,38
+oci_translation	-3326	4184	-58402	-3920	35962	currency translation adjustments, foreign operations
+oci_total	406288	519733	422561	577643	580025	IS/notes: letters H1-24 p24,38,44; H2-24 p27,34-40; H1-25 p27,38-48; H2-25 p27,34-40; H1-26 p18,25,32,38
