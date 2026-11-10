@@ -1,3 +1,5 @@
+> **Superseded in part by `02_revised_findings_and_plan.md`** (error list, disclosure gaps, structure and sequence updated after reading all Drive documents; the Balance sheet & cash tab was dropped).
+
 # Adyen metrics tracker: structure review and recommendations
 
 Scope: review of the playground copy "Adyen metrics tracker_CLAUDE" (all 7 tabs), checked against three source files: the H1 2026 Shareholder Letter, the Q3 2026 Business Update and the Q3 2026 Quarterly Comparison (xlsx). Nothing has been changed in the file.
