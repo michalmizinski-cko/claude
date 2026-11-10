@@ -1,0 +1,160 @@
+row	key	label	display_unit	stored_as	section
+7	tpv_total	Total Processing Volume (TPV)	€m	EUR	Operating volumes and KPIs
+8	tpv_fullstack_pct	Full Stack Acquiring Volume as % of TPV	%	ratio	Operating volumes and KPIs
+9	tpv_fullstack	Full Stack Acquiring Volume	€m	EUR	Operating volumes and KPIs
+10	tpv_gateway_pct	Gateway or Gateway-like Volume as % of TPV	%	ratio	Operating volumes and KPIs
+11	tpv_gateway	Gateway or Gateway-like Volume	€m	EUR	Operating volumes and KPIs
+13	tpv_old_total	Old Total Processing Volume (TPV) disclosures	€m	EUR	Operating volumes and KPIs
+14	tpv_old_enterprise_12m	Enterprise (more than EUR 12m TPV), old	€m	EUR	Operating volumes and KPIs
+15	tpv_old_enterprise_25m	Enterprise (more than EUR 25m TPV), new	€m	EUR	Operating volumes and KPIs
+16	tpv_old_enterprise_25m_pos	of which Unified Commerce / POS	€m	EUR	Operating volumes and KPIs
+17	tpv_old_midmarket_12m	Mid-Market (up to EUR12m TPV), old	€m	EUR	Operating volumes and KPIs
+18	tpv_old_midmarket_25m	Mid-Market (up to EUR25m TPV), new	€m	EUR	Operating volumes and KPIs
+20	chk_tpv_pillars_vs_total	Check: pillar sum less printed total TPV	€m	EUR	Operating volumes and KPIs
+21	tpv_pillars_total	New Total Processing Volume (TPV) disclosures	€m	EUR	Operating volumes and KPIs
+22	tpv_digital	TPV - Digital	€m	EUR	Operating volumes and KPIs
+23	tpv_uc	TPV - Unified Commerce	€m	EUR	Operating volumes and KPIs
+24	tpv_uc_online	TPV - Unified Commerce - Online	€m	EUR	Operating volumes and KPIs
+25	tpv_uc_pos	TPV - Unified Commerce - POS	€m	EUR	Operating volumes and KPIs
+26	tpv_platforms	TPV - Platforms	€m	EUR	Operating volumes and KPIs
+27	tpv_platforms_online	TPV - Platforms - Online	€m	EUR	Operating volumes and KPIs
+28	tpv_platforms_pos	TPV - Platforms - POS	€m	EUR	Operating volumes and KPIs
+30	tpv_pos_total	POS processed volume	€m	EUR	Operating volumes and KPIs
+32	transactions	Number of transactions	#bn	count	Operating volumes and KPIs
+34	grossrev_total	Gross Revenue - Type of goods or services breakdown	€k	EUR	Gross revenue
+35	grossrev_settlement	Settlement fees	€k	EUR	Gross revenue
+36	grossrev_processing	Processing fees	€k	EUR	Gross revenue
+37	grossrev_goods	Sales of goods	€k	EUR	Gross revenue
+38	grossrev_other	Other services	€k	EUR	Gross revenue
+40	grossrev_geo_total	Gross Revenue - Geographical breakdown (based on billing location)	€k	EUR	Gross revenue
+41	grossrev_geo_emea	Gross revenue - Europe / EMEA since H2 2020 (includes RoW)	€k	EUR	Gross revenue
+42	grossrev_geo_na	Gross revenue - North America	€k	EUR	Gross revenue
+43	grossrev_geo_latam	Gross revenue - Latin America	€k	EUR	Gross revenue
+44	grossrev_geo_apac	Gross revenue - Asia-Pacific	€k	EUR	Gross revenue
+45	grossrev_geo_row	Gross revenue - Rest of World	€k	EUR	Gross revenue
+47	cos_total	Cost of Sales	€k	EUR	Cost of sales and interest
+48	cos_fin_institutions	Costs incurred from financial institutions	€k	EUR	Cost of sales and interest
+49	cos_goods_sold	Cost of goods sold	€k	EUR	Cost of sales and interest
+51	netrev_noninterest	Net non-interest revenue	€k	EUR	Cost of sales and interest
+53	netinterest_total	Net interest income	€k	EUR	Cost of sales and interest
+54	interest_income	Interest income	€k	EUR	Cost of sales and interest
+55	interest_expense	Interest expense	€k	EUR	Cost of sales and interest
+57	netrev_total	Net Revenue	€k	EUR	Net revenue
+59	netrev_pillars_total	Net Revenue - Commercial Pillar breakdown	€k	EUR	Net revenue
+60	netrev_digital	Net revenue - Digital	€k	EUR	Net revenue
+61	netrev_uc	Net revenue - Unified Commerce	€k	EUR	Net revenue
+62	netrev_platforms	Net revenue - Platforms	€k	EUR	Net revenue
+64	netrev_geo_total	Net Revenue - Geographical breakdown (based on billing location)	€k	EUR	Net revenue
+65	netrev_geo_emea	Net revenue - Europe / EMEA since H2 2020 (includes RoW)	€k	EUR	Net revenue
+66	netrev_geo_na	Net revenue - North America	€k	EUR	Net revenue
+67	netrev_geo_latam	Net revenue - Latin America	€k	EUR	Net revenue
+68	netrev_geo_apac	Net revenue - Asia-Pacific	€k	EUR	Net revenue
+69	netrev_geo_row	Net revenue - Rest of World	€k	EUR	Net revenue
+70	netrev_geo_unallocated_restatement	Restatement not allocated by region	€k	EUR	Net revenue
+71	take_rate_bps	Take rate	bps	bps	Net revenue
+73	opex_wages_total	Wages and salaries	€k	EUR	Operating expenses
+74	opex_salaries	Salaries and wages	€k	EUR	Operating expenses
+75	opex_sbc_total	Share-based compensation	€k	EUR	Operating expenses
+76	opex_sbc_equity	Share-based compensation - Equity-settled	€k	EUR	Operating expenses
+77	opex_sbc_cash	Share-based compensation - Cash-settled	€k	EUR	Operating expenses
+79	opex_social_total	Social securities and pension costs	€k	EUR	Operating expenses
+80	opex_social_security	Social securities	€k	EUR	Operating expenses
+81	opex_pension	Pension costs - defined contribution plans	€k	EUR	Operating expenses
+83	opex_da	Amortization and depreciation	€k	EUR	Operating expenses
+85	opex_other_total	Other operating expenses	€k	EUR	Operating expenses
+86	opex_other_marketing	Sales and marketing costs	€k	EUR	Operating expenses
+87	opex_other_it	IT costs	€k	EUR	Operating expenses
+88	opex_other_advisory	Advisory costs	€k	EUR	Operating expenses
+89	opex_other_travel	Travel and other staff expenses	€k	EUR	Operating expenses
+90	opex_other_contractors	Contractor costs	€k	EUR	Operating expenses
+91	opex_other_office	Office costs	€k	EUR	Operating expenses
+92	opex_other_housing	Housing costs	€k	EUR	Operating expenses
+93	opex_other_misc	Miscellaneous operating expenses	€k	EUR	Operating expenses
+94	opex_other_un_sdg	1% for the UN SDGs	€k	EUR	Operating expenses
+95	opex_other_insurance	Insurances	€k	EUR	Operating expenses
+96	opex_other_bad_debts	Bad debts and provisions	€k	EUR	Operating expenses
+97	opex_other_oneoff_acq	One-off acquisition costs	€k	EUR	Operating expenses
+99	other_income	Other income	€k	EUR	Operating expenses
+101	other_gains_losses	Other gains and losses	€k	EUR	Operating expenses
+103	ebit	Income before net finance income/(expense) and income taxes	€k	EUR	Profit and finance results
+105	netfin_total	Net finance income/(expense)	€k	EUR	Profit and finance results
+106	fin_income	Finance income	€k	EUR	Profit and finance results
+107	fin_expense	Finance expense	€k	EUR	Profit and finance results
+108	fin_other_total	Other financial results	€k	EUR	Profit and finance results
+109	fin_other_fx	Exchange gains	€k	EUR	Profit and finance results
+110	fin_other_fv_total	Fair value re-measurement of financial instruments	€k	EUR	Profit and finance results
+111	fin_other_fv_derivatives	Derivative liabilities	€k	EUR	Profit and finance results
+112	fin_other_fv_fvpl	Other financial assets at FVPL	€k	EUR	Profit and finance results
+113	fin_other_redemption_loss	Loss on redemption of other financial assets at amortized cost	€k	EUR	Profit and finance results
+114	fin_other_other	Other	€k	EUR	Profit and finance results
+116	pbt	Income before taxes	€k	EUR	Profit and finance results
+118	tax	Income taxes	€k	EUR	Profit and finance results
+120	net_income	Net income for the period	€k	EUR	Profit and finance results
+129	ebitda	EBITDA	€k	EUR	Non-IFRS measures and cash flow items
+130	ebitda_ebit	(+) Income before net finance income/(expense) and income taxes	€k	EUR	Non-IFRS measures and cash flow items
+131	ebitda_da	(+) Amortization and depreciation	€k	EUR	Non-IFRS measures and cash flow items
+133	ebitda_margin	EBITDA margin (%)	%	ratio	Non-IFRS measures and cash flow items
+135	ebitda_adj_visa	Extraordinary Visa gain	€k	EUR	Non-IFRS measures and cash flow items
+137	ebitda_adjusted	Adjusted EBITDA	€k	EUR	Non-IFRS measures and cash flow items
+139	ebitda_adjusted_margin	Adjusted EBITDA Margin (%)	%	ratio	Non-IFRS measures and cash flow items
+141	capex_total	CapEx	€k	EUR	Non-IFRS measures and cash flow items
+142	capex_ppe	(+) Purchases of plant and equipment, excl. POS rental terminals	€k	EUR	Non-IFRS measures and cash flow items
+143	capex_intangibles	(+) Capitalization of intangible assets	€k	EUR	Non-IFRS measures and cash flow items
+146	fcf	Free Cash Flow (FCF)	€k	EUR	Non-IFRS measures and cash flow items
+147	fcf_ebitda	(+) Adjusted EBITDA	€k	EUR	Non-IFRS measures and cash flow items
+148	fcf_capex	(-) CapEx	€k	EUR	Non-IFRS measures and cash flow items
+149	fcf_leases	(-) Lease payments	€k	EUR	Non-IFRS measures and cash flow items
+151	fcf_conversion	Free Cash Flow (FCF) conversion ratio	%	ratio	Non-IFRS measures and cash flow items
+155	fte_total	FTEs - Office breakdown (total)	#	count	FTEs
+157	fte_emea	FTEs - EMEA	#	count	FTEs
+158	fte_emea_amsterdam	Amsterdam	#	count	FTEs
+159	fte_emea_london	London	#	count	FTEs
+160	fte_emea_paris	Paris	#	count	FTEs
+161	fte_emea_berlin	Berlin	#	count	FTEs
+162	fte_emea_madrid	Madrid	#	count	FTEs
+163	fte_emea_stockholm	Stockholm	#	count	FTEs
+164	fte_emea_brussels	Brussels	#	count	FTEs
+165	fte_emea_manchester	Manchester	#	count	FTEs
+166	fte_emea_milan	Milan	#	count	FTEs
+167	fte_emea_munich	Munich	#	count	FTEs
+168	fte_emea_warsaw	Warsaw	#	count	FTEs
+169	fte_emea_dubai	Dubai	#	count	FTEs
+170	fte_emea_prague	Prague	#	count	FTEs
+172	fte_apac	FTEs - Asia-Pacific	#	count	FTEs
+173	fte_apac_singapore	Singapore	#	count	FTEs
+174	fte_apac_sydney	Sydney	#	count	FTEs
+175	fte_apac_shanghai	Shanghai	#	count	FTEs
+176	fte_apac_melbourne	Melbourne	#	count	FTEs
+177	fte_apac_hong_kong	Hong Kong	#	count	FTEs
+178	fte_apac_tokyo	Tokyo	#	count	FTEs
+179	fte_apac_mumbai	Mumbai	#	count	FTEs
+180	fte_apac_kuala_lumpur	Kuala Lumpur	#	count	FTEs
+181	fte_apac_bengaluru	Bengaluru	#	count	FTEs
+182	fte_apac_auckland	Auckland	#	count	FTEs
+184	fte_na	FTEs - North America	#	count	FTEs
+185	fte_na_san_francisco	San Francisco	#	count	FTEs
+186	fte_na_new_york	New York	#	count	FTEs
+187	fte_na_boston	Boston	#	count	FTEs
+188	fte_na_toronto	Toronto	#	count	FTEs
+189	fte_na_chicago	Chicago	#	count	FTEs
+191	fte_latam	FTEs - Latin America	#	count	FTEs
+192	fte_latam_sao_paulo	Sao Paulo	#	count	FTEs
+193	fte_latam_mexico_city	Mexico City	#	count	FTEs
+194	fte_latam_sao_jose	Sao Jose dos Campos	#	count	FTEs
+196	fte_other	Other offices (incl. rounding to printed total)	#	count	FTEs
+202	chk_netrev_pillars	Net revenue: pillars less total	€k	EUR	Checks
+203	chk_netrev_regions	Net revenue: regions + unallocated restatement less total	€k	EUR	Checks
+204	chk_grossrev_regions	Gross revenue: regions less total	€k	EUR	Checks
+205	chk_wages_sublines	Wages and salaries: sub-lines less total	€k	EUR	Checks
+206	chk_social_sublines	Social security and pension: sub-lines less total	€k	EUR	Checks
+207	chk_sbc_sublines	Share-based compensation: equity + cash less total	€k	EUR	Checks
+208	chk_finother_components	Other financial results: components less total	€k	EUR	Checks
+209	chk_tpv_pillars	TPV: pillar sum less printed total	€m	EUR	Checks
+210	chk_pos_pillars	POS volume: pillar POS less total	€m	EUR	Checks
+211	chk_fy_tpv_total	FY less sum of halves: TPV	€m	EUR	Checks
+212	chk_fy_tpv_digital	FY less sum of halves: Digital TPV	€m	EUR	Checks
+213	chk_fy_tpv_uc	FY less sum of halves: Unified Commerce TPV	€m	EUR	Checks
+214	chk_fy_tpv_platforms	FY less sum of halves: Platforms TPV	€m	EUR	Checks
+215	chk_fy_pos	FY less sum of halves: POS volume	€m	EUR	Checks
+216	chk_fy_netrev	FY less sum of halves: net revenue	€k	EUR	Checks
+217	chk_fy_net_income	FY less sum of halves: net income	€k	EUR	Checks
