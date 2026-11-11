@@ -1,0 +1,8 @@
+file	location	doc_label	period	doc_value	tracker_key	tracker_row	tracker_value	difference	comment
+2025-H1 financial comparison	H1 2025 non-IFRS: Total processed volume	Total processed volume (EUR bn)	2025H1	649.0	tpv_pillars_total	21	649.1	0.1	tracker row is sum of rounded pillars (364.6+189.4+95.1); printed total 649.0 (tpv_total row is correct 649.0)
+2025-H2 financial comparison	H1/H2 2025 non-IFRS: Total processed volume	Total processed volume (EUR bn)	2025H2	745.3	tpv_pillars_total	21	745.2	-0.1	sum of rounded pillars (379.7+252.1+113.4=745.2); printed 745.3; tpv_total correct
+2024-H2 / 2025-H2 financial comparison	H2 2024 Unified Commerce	Unified Commerce (EUR bn)	2024H2	194.2	tpv_uc	23	194.4	0.2	KNOWN exception (plug), confirmed in both files
+2025-H2 financial comparison (quarterly)	Net revenue pillars, Q4 2024 comparative	Digital	2024Q4	344,905	netrev_digital	60	344901	-4	comparative in H2-25 file differs from 344,901 in H1-25 file; tracker uses older value; immaterial restatement/rounding
+2025-H2 financial comparison (quarterly)	Net revenue pillars, Q4 2024 comparative	Unified Commerce	2024Q4	186,718	netrev_uc	61	186721	3	as above (H1-25 file prints 186,721)
+2025-H2 financial comparison (quarterly)	Net revenue pillars, Q4 2024 comparative	Platforms	2024Q4	52,803	netrev_platforms	62	52802	-1	as above, 1 unit
+2025-H2 financial comparison (quarterly)	Processed volume, Q2 2024 comparative	Processed volume (EUR bn)	2024Q2	321.8	tpv_total	7	321.7	-0.1	H2-25 file prints 321.8 for Q2 2024 (total and pillar-sum), H2-24 and H1-25 files print 321.7; tracker follows 321.7

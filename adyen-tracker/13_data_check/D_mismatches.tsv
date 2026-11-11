@@ -1,0 +1,6 @@
+file	location	doc_label	period	doc_value	tracker_key	tracker_row	tracker_value	difference	comment
+2023-Q3 update (page images)	p1 Net Revenue	cc: net revenue 4% higher than reported (implies cc growth ~26.8%)	2023Q3	~0.268 (derived)	kpi_netrev_yoy_cc	200	0.26	~-0.008	low severity: 4% is rounded; 26% needs ratio ~3.5%; not a clear error, verify against another source
+2024-Q1 update	Unified Commerce	UC processed volume YoY	2024Q1	+30%	tpv_uc	23	64.6 vs 49.9 (Q1-23) = +29.5%	-0.5pt	rounding of 0.1bn inputs; likely fine
+2024-Q1 update	Platforms	Platforms processed volume YoY	2024Q1	+55%	tpv_platforms	26	36.9 vs 23.9 = +54.4%	-0.6pt	rounding of tracker volumes (Q1-23 platforms 23.9 maybe ~23.8); low severity
+2026-Q3 update	Overview	Transacting terminals total platform, +25% YoY	2026Q3	878k, +25%	kpi_terminals_total	204	878000 vs Q3-25 UC 420k + Plat 277k = 697k = +26.0%	+1pt	Q3-25 total terminals not in tracker as one number; derived sum gives 26%, printed 25% (implies ~702k); low severity
+2026-Q3 update	Platforms	Active business customers +48% YoY	2026Q3	312k, +48%	kpi_platform_customers	205	312000 vs 212000 = +47.2%	-0.8pt	Q3-26 definition is "active" customers; year-ago base may differ (implied ~211k); low severity
