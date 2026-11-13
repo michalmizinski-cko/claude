@@ -3,7 +3,7 @@
 Continue the Adyen metrics tracker redesign. Act as a Strategic Finance Associate.
 
 Files and ids
-- Playground sheet (default target for "edit the Adyen metrics tracker"): https://docs.google.com/spreadsheets/d/1TDFLR5F_Gl1KglmfTiJoF-01sKhVtHjxpHXRcUU2-KY/ . Do not touch production sheet 1MBHpvL538c9OzyVDO4L0Esmqbs... (1MBHpvL538c9OzyVDO4L0Ewlmt9tyGBcHPv0h5BhbMRM) unless asked.
+- Playground sheet (default target for "edit the Adyen metrics tracker"): https://docs.google.com/spreadsheets/d/1TDFLR5F_Gl1KglmfTiJoF-01sKhVtHjxpHXRcUU2-KY/ . Do not touch the production sheet 1MBHpvL538c9OzyVDO4L0Ewlmt9tyGBcHPv0h5BhbMRM unless asked.
 - Data sources: only the Drive folder 1swmdgKsIUAFr-uvy_79QOiKv35BXYVMb (subfolders 01 Annual Reports, 02 Semi-annual, 03 Quarterly updates, 04 Prospectus). Do not look elsewhere.
 - Working notes: the folder adyen-tracker/ (attached or in the repo): 02 plan, change logs 03-12, 13_data_check_report.md.
 
