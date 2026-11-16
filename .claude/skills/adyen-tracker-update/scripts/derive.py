@@ -14,7 +14,7 @@ rows = list(csv.DictReader(open(appr), delimiter='\t'))
 for r in rows:
     if r.get('action') in ('write', 'overwrite'):
         data[f"{r['key']}|{r['period']}"] = float(r['value_stored_unit'])
-haveq = {k.split('|')[0] for k in data if '|' in k and 'Q' in k.split('|')[1]}
+haveq = {k.split('|')[0] for k in data if '|' in k and 'Q' in k.split('|')[1]} | {k for k in km if km[k]['kind'] == 'stock' and (k.startswith('kpi_') or k == 'fte_total')}
 new = []
 def get(k, p): return data.get(f'{k}|{p}')
 def val_out(k, v): return v / float(km[k]['scale_to_euros_or_count'])

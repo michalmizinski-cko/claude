@@ -24,7 +24,7 @@ for r in csv.DictReader(open(reader), delimiter='\t'):
     if addr in formulas:   # formula cell: never overwritten; the document value only checks the sheet's computed value
         diff = None if old is None else new - old
         tol = TOL.get(km[k]['unit_label'], 1)
-        row.update(cls='formula_pending' if diff is None else ('formula_ok' if abs(diff) <= tol else 'formula_diff'), stored='' if old is None else from_euros(k, old, km), action='skip', value_stored_unit=new)
+        row.update(cls='formula_pending' if (diff is None or (old == 0 and new != 0)) else ('formula_ok' if abs(diff) <= tol else 'formula_diff'), stored='' if old is None else from_euros(k, old, km), action='skip', value_stored_unit=new)
         res.append(row); continue
     unit = km[k]['unit_label']
     if old is None:

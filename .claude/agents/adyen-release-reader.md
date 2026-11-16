@@ -21,8 +21,8 @@ You extract numbers from Adyen documents for the Adyen metrics tracker. You neve
 - `value`: the printed number in the unit of the key's `unit_label` in key_map.tsv: `€k` = EUR thousand, `€m` rows = EUR billion (volumes, one decimal as printed), `#bn` = billions, `#` = count (thousand-counts converted to counts: 878k = 878000), `%` = fraction (23% = 0.23), `bps` = number, `€/sh` = EUR per share. Follow the sign rules in label_map.md (costs and outflows negative; CapEx and lease payments negative although printed positive).
 - `status`: `printed` (appears in the document) or `derived` (you computed it from printed numbers; say how in `note`).
 - `source`: document short name and page or sheet (e.g. `2026-Q3 comparison xlsx, sheet 1` or `H1-26 letter p.18`).
-- `note`: only when needed: definition changes, "restated vs earlier release", scrambled text, sums that do not tie.
-- Include every number that maps to a key, for the current period AND the comparative periods the document prints. Where the same period appears twice in one document with different values, output both rows and say so in `note`.
+- `note`: leave EMPTY for ordinary printed values (the note becomes a cell note in the sheet). Fill it only for: derived rows (say how), definition changes, "restated vs earlier release", sums that do not tie, items printed twice with different values. Do not write sign or unit remarks.
+- Include every number that maps to a key, for the current period AND the comparative periods the document prints. Where the same period appears twice in one document with different values (e.g. 682,147 and 682,148), output BOTH rows with the same key and period and say so in `note`; the main session decides.
 - Leave a value out (do not write 0) when the document prints nothing. A printed dash means 0: write 0 with note `printed as dash`.
 
 ## Self-checks before you answer
