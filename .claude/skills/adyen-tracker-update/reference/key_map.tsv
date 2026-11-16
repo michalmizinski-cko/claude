@@ -1,0 +1,241 @@
+key	label	unit_label	kind	scale_to_euros_or_count	row_when_built
+tpv_total	Total Processing Volume (TPV)	€m	flow	1000000000	7
+tpv_fullstack_pct	Full Stack Acquiring Volume as % of TPV	%	ratio	1	8
+tpv_fullstack	Full Stack Acquiring Volume	€m	flow	1000000000	9
+tpv_gateway_pct	Gateway or Gateway-like Volume as % of TPV	%	ratio	1	10
+tpv_gateway	Gateway or Gateway-like Volume	€m	flow	1000000000	11
+tpv_old_total	Old Total Processing Volume (TPV) disclosures	€m	flow	1000000000	13
+tpv_old_enterprise_12m	Enterprise (more than EUR 12m TPV), old	€m	flow	1000000000	14
+tpv_old_enterprise_25m	Enterprise (more than EUR 25m TPV), new	€m	flow	1000000000	15
+tpv_old_enterprise_25m_pos	of which Unified Commerce / POS	€m	flow	1000000000	16
+tpv_old_midmarket_12m	Mid-Market (up to EUR12m TPV), old	€m	flow	1000000000	17
+tpv_old_midmarket_25m	Mid-Market (up to EUR25m TPV), new	€m	flow	1000000000	18
+tpv_pillars_total	New Total Processing Volume (TPV) disclosures	€m	flow	1000000000	21
+tpv_digital	TPV - Digital	€m	flow	1000000000	22
+tpv_uc	TPV - Unified Commerce	€m	flow	1000000000	23
+tpv_uc_online	TPV - Unified Commerce - Online	€m	flow	1000000000	24
+tpv_uc_pos	TPV - Unified Commerce - POS	€m	flow	1000000000	25
+tpv_platforms	TPV - Platforms	€m	flow	1000000000	26
+tpv_platforms_online	TPV - Platforms - Online	€m	flow	1000000000	27
+tpv_platforms_pos	TPV - Platforms - POS	€m	flow	1000000000	28
+tpv_digital_pos	TPV - Digital - POS	€m	flow	1000000000	29
+tpv_pos_total	POS processed volume	€m	flow	1000000000	30
+transactions	Number of transactions	#bn	flow	1000000000	32
+grossrev_total	Gross Revenue - Type of goods or services breakdown	€k	flow	1000	34
+grossrev_settlement	Settlement fees	€k	flow	1000	35
+grossrev_processing	Processing fees	€k	flow	1000	36
+grossrev_goods	Sales of goods	€k	flow	1000	37
+grossrev_other	Other services	€k	flow	1000	38
+grossrev_geo_total	Gross Revenue - Geographical breakdown (based on billing location)	€k	flow	1000	40
+grossrev_geo_emea	Gross revenue - Europe / EMEA since H2 2020 (includes RoW)	€k	flow	1000	41
+grossrev_geo_na	Gross revenue - North America	€k	flow	1000	42
+grossrev_geo_latam	Gross revenue - Latin America	€k	flow	1000	43
+grossrev_geo_apac	Gross revenue - Asia-Pacific	€k	flow	1000	44
+grossrev_geo_row	Gross revenue - Rest of World	€k	flow	1000	45
+cos_total	Cost of Sales	€k	flow	1000	47
+cos_fin_institutions	Costs incurred from financial institutions	€k	flow	1000	48
+cos_goods_sold	Cost of goods sold	€k	flow	1000	49
+netrev_noninterest	Net non-interest revenue	€k	flow	1000	51
+netinterest_total	Net interest income	€k	flow	1000	53
+interest_income	Interest income	€k	flow	1000	54
+interest_expense	Interest expense	€k	flow	1000	55
+netrev_total	Net Revenue	€k	flow	1000	57
+netrev_pillars_total	Net Revenue - Commercial Pillar breakdown	€k	flow	1000	59
+netrev_digital	Net revenue - Digital	€k	flow	1000	60
+netrev_uc	Net revenue - Unified Commerce	€k	flow	1000	61
+netrev_platforms	Net revenue - Platforms	€k	flow	1000	62
+netrev_geo_total	Net Revenue - Geographical breakdown (based on billing location)	€k	flow	1000	64
+netrev_geo_emea	Net revenue - Europe / EMEA since H2 2020 (includes RoW)	€k	flow	1000	65
+netrev_geo_na	Net revenue - North America	€k	flow	1000	66
+netrev_geo_latam	Net revenue - Latin America	€k	flow	1000	67
+netrev_geo_apac	Net revenue - Asia-Pacific	€k	flow	1000	68
+netrev_geo_row	Net revenue - Rest of World	€k	flow	1000	69
+netrev_geo_unallocated_restatement	Restatement not allocated by region	€k	flow	1000	70
+take_rate_bps	Take rate	bps	ratio	1	71
+opex_wages_total	Wages and salaries	€k	flow	1000	73
+opex_salaries	Salaries and wages	€k	flow	1000	74
+opex_sbc_total	Share-based compensation	€k	flow	1000	75
+opex_sbc_equity	Share-based compensation - Equity-settled	€k	flow	1000	76
+opex_sbc_cash	Share-based compensation - Cash-settled	€k	flow	1000	77
+opex_social_total	Social securities and pension costs	€k	flow	1000	79
+opex_social_security	Social securities	€k	flow	1000	80
+opex_pension	Pension costs - defined contribution plans	€k	flow	1000	81
+opex_da	Amortization and depreciation	€k	flow	1000	83
+opex_other_total	Other operating expenses	€k	flow	1000	85
+opex_other_marketing	Sales and marketing costs	€k	flow	1000	86
+opex_other_it	IT costs	€k	flow	1000	87
+opex_other_advisory	Advisory costs	€k	flow	1000	88
+opex_other_travel	Travel and other staff expenses	€k	flow	1000	89
+opex_other_contractors	Contractor costs	€k	flow	1000	90
+opex_other_office	Office costs	€k	flow	1000	91
+opex_other_housing	Housing costs	€k	flow	1000	92
+opex_other_misc	Miscellaneous operating expenses	€k	flow	1000	93
+opex_other_un_sdg	1% for the UN SDGs	€k	flow	1000	94
+opex_other_insurance	Insurances	€k	flow	1000	95
+opex_other_bad_debts	Bad debts and provisions	€k	flow	1000	96
+opex_other_oneoff_acq	One-off acquisition costs	€k	flow	1000	97
+other_income	Other income	€k	flow	1000	99
+other_gains_losses	Other gains and losses	€k	flow	1000	101
+ebit	Income before net finance income/(expense) and income taxes	€k	flow	1000	103
+netfin_total	Net finance income/(expense)	€k	flow	1000	105
+fin_income	Finance income	€k	flow	1000	106
+fin_expense	Finance expense	€k	flow	1000	107
+fin_other_total	Other financial results	€k	flow	1000	108
+fin_other_fx	Exchange gains	€k	flow	1000	109
+fin_other_fv_total	Fair value re-measurement of financial instruments	€k	flow	1000	110
+fin_other_fv_derivatives	Derivative liabilities	€k	flow	1000	111
+fin_other_fv_fvpl	Other financial assets at FVPL	€k	flow	1000	112
+fin_other_redemption_loss	Loss on redemption of other financial assets at amortized cost	€k	flow	1000	113
+fin_other_other	Other	€k	flow	1000	114
+pbt	Income before taxes	€k	flow	1000	116
+tax	Income taxes	€k	flow	1000	118
+net_income	Net income for the period	€k	flow	1000	120
+ebitda	EBITDA	€k	flow	1000	129
+ebitda_ebit	(+) Income before net finance income/(expense) and income taxes	€k	flow	1000	130
+ebitda_da	(+) Amortization and depreciation	€k	flow	1000	131
+ebitda_margin	EBITDA margin (%)	%	ratio	1	133
+ebitda_adj_visa	Extraordinary Visa gain	€k	flow	1000	135
+ebitda_adjusted	Adjusted EBITDA	€k	flow	1000	137
+ebitda_adjusted_margin	Adjusted EBITDA Margin (%)	%	ratio	1	139
+capex_total	CapEx	€k	flow	1000	141
+capex_ppe	(+) Purchases of plant and equipment, excl. POS rental terminals	€k	flow	1000	142
+capex_intangibles	(+) Capitalization of intangible assets	€k	flow	1000	143
+fcf	Free Cash Flow (FCF)	€k	flow	1000	146
+fcf_ebitda	(+) Adjusted EBITDA	€k	flow	1000	147
+fcf_capex	(-) CapEx	€k	flow	1000	148
+fcf_leases	(-) Lease payments	€k	flow	1000	149
+fcf_conversion	Free Cash Flow (FCF) conversion ratio	%	ratio	1	151
+fte_total	FTEs - Office breakdown (total)	#	stock	1	155
+fte_emea	FTEs - EMEA	#	stock	1	157
+fte_emea_amsterdam	Amsterdam	#	stock	1	158
+fte_emea_london	London	#	stock	1	159
+fte_emea_paris	Paris	#	stock	1	160
+fte_emea_berlin	Berlin	#	stock	1	161
+fte_emea_madrid	Madrid	#	stock	1	162
+fte_emea_stockholm	Stockholm	#	stock	1	163
+fte_emea_brussels	Brussels	#	stock	1	164
+fte_emea_manchester	Manchester	#	stock	1	165
+fte_emea_milan	Milan	#	stock	1	166
+fte_emea_munich	Munich	#	stock	1	167
+fte_emea_warsaw	Warsaw	#	stock	1	168
+fte_emea_dubai	Dubai	#	stock	1	169
+fte_emea_prague	Prague	#	stock	1	170
+fte_apac	FTEs - Asia-Pacific	#	stock	1	172
+fte_apac_singapore	Singapore	#	stock	1	173
+fte_apac_sydney	Sydney	#	stock	1	174
+fte_apac_shanghai	Shanghai	#	stock	1	175
+fte_apac_melbourne	Melbourne	#	stock	1	176
+fte_apac_hong_kong	Hong Kong	#	stock	1	177
+fte_apac_tokyo	Tokyo	#	stock	1	178
+fte_apac_mumbai	Mumbai	#	stock	1	179
+fte_apac_kuala_lumpur	Kuala Lumpur	#	stock	1	180
+fte_apac_bengaluru	Bengaluru	#	stock	1	181
+fte_apac_auckland	Auckland	#	stock	1	182
+fte_na	FTEs - North America	#	stock	1	184
+fte_na_san_francisco	San Francisco	#	stock	1	185
+fte_na_new_york	New York	#	stock	1	186
+fte_na_boston	Boston	#	stock	1	187
+fte_na_toronto	Toronto	#	stock	1	188
+fte_na_chicago	Chicago	#	stock	1	189
+fte_latam	FTEs - Latin America	#	stock	1	191
+fte_latam_sao_paulo	Sao Paulo	#	stock	1	192
+fte_latam_mexico_city	Mexico City	#	stock	1	193
+fte_latam_sao_jose	Sao Jose dos Campos	#	stock	1	194
+fte_other	Other offices (incl. rounding to printed total)	#	stock	1	196
+kpi_netrev_yoy	Net revenue growth YoY (reported)	%	ratio	1	199
+kpi_netrev_yoy_cc	Net revenue growth YoY, constant currency (as printed)	%	ratio	1	200
+kpi_pos_share	POS volume as % of processed volume	%	ratio	1	201
+kpi_terminals_uc	Transacting terminals: Unified Commerce	#	stock	1	202
+kpi_terminals_platforms	Transacting terminals: Platforms	#	stock	1	203
+kpi_terminals_total	Transacting terminals: total platform (new basis from H1-26)	#	stock	1	204
+kpi_platform_customers	Platforms: business customers (Q3-26: active business customers)	#	stock	1	205
+kpi_platforms_over_1bn	Platform customers processing over EUR 1bn annually	#	stock	1	206
+kpi_uc_multi_region	UC customers processing in multiple regions	#	stock	1	207
+kpi_uc_across_channels	UC customers processing across channels at scale	#	stock	1	208
+kpi_midmarket_merchants	Mid-market merchants (under EUR 25m volume; discontinued after H2-21)	#	stock	1	209
+kpi_fte_net_new	FTEs: net new in period (total)	#	stock	1	210
+kpi_fte_acquired	FTEs: acquired in period	#	stock	1	211
+kpi_fte_net_new_underlying	FTEs: net new in period, underlying	#	stock	1	212
+bs_ppe	Property, plant and equipment	€k	stock	1000	215
+bs_rou	Right-of-use assets	€k	stock	1000	216
+bs_intangibles	Intangible assets (incl. goodwill)	€k	stock	1000	217
+bs_dta	Deferred tax assets	€k	stock	1000	218
+bs_contract_assets_nc	Contract assets, non-current	€k	stock	1000	219
+bs_other_nc_assets	Other non-current assets (everything else non-current)	€k	stock	1000	220
+bs_total_nc_assets	Total non-current assets	€k	stock	1000	221
+bs_inventories	Inventories	€k	stock	1000	222
+bs_receivables	Trade and other receivables	€k	stock	1000	223
+bs_contract_assets_c	Contract assets, current	€k	stock	1000	224
+bs_current_tax_assets	Current tax assets	€k	stock	1000	225
+bs_other_current_assets	Other current assets (prepaid, other financial assets, anything else current except cash)	€k	stock	1000	226
+bs_cash	Cash and cash equivalents	€k	stock	1000	227
+bs_total_current_assets	Total current assets	€k	stock	1000	228
+bs_total_assets	Total assets	€k	stock	1000	229
+bs_share_capital	Share capital	€k	stock	1000	230
+bs_share_premium	Share premium	€k	stock	1000	231
+bs_retained_earnings	Retained earnings (incl. result for the period)	€k	stock	1000	232
+bs_other_reserves	Other reserves (translation, share-based payment, treasury shares, anything else in equity)	€k	stock	1000	233
+bs_total_equity	Total equity	€k	stock	1000	234
+bs_lease_nc	Lease liabilities, non-current	€k	stock	1000	235
+bs_borrowings_nc	Borrowings, non-current	€k	stock	1000	236
+bs_dtl	Deferred tax liabilities	€k	stock	1000	237
+bs_other_nc_liab	Other non-current liabilities (provisions, anything else)	€k	stock	1000	238
+bs_total_nc_liab	Total non-current liabilities	€k	stock	1000	239
+bs_payables_merchants	Payables to merchants	€k	stock	1000	240
+bs_trade_other_payables	Trade and other payables (excl. merchants)	€k	stock	1000	241
+bs_lease_c	Lease liabilities, current	€k	stock	1000	242
+bs_borrowings_c	Borrowings / overdrafts, current	€k	stock	1000	243
+bs_current_tax_liab	Current tax liabilities	€k	stock	1000	244
+bs_other_c_liab	Other current liabilities (provisions, contract liabilities, anything else)	€k	stock	1000	245
+bs_total_c_liab	Total current liabilities	€k	stock	1000	246
+bs_total_liab	Total liabilities	€k	stock	1000	247
+bs_total_equity_liab	Total equity and liabilities	€k	stock	1000	248
+bs_cash_central_banks	Memo: cash at central banks	€k	stock	1000	249
+bs_cash_other_banks	Memo: cash at other banks / other cash	€k	stock	1000	250
+bs_restricted_cash_other_banks	Memo: restricted cash at other banks	€k	stock	1000	251
+bs_restricted_cash_central_banks	Memo: restricted cash at central banks (disclosed from H2-24)	€k	stock	1000	252
+bs_restricted_cash	Memo: restricted cash, total (from H2-24)	€k	stock	1000	253
+bs_shares_outstanding	Shares outstanding at period end	#	stock	1	254
+bs_treasury_shares	Treasury shares at period end	#	stock	1	255
+cf_pbt	Profit before tax	€k	flow	1000	258
+cf_da	Depreciation and amortisation	€k	flow	1000	259
+cf_sbc	Share-based payments	€k	flow	1000	260
+cf_net_finance	Net finance result and other non-cash adjustments (combine)	€k	flow	1000	261
+cf_wc_receivables	Change in receivables (incl. contract assets/inventories)	€k	flow	1000	262
+cf_wc_payables	Change in payables (excl. merchants)	€k	flow	1000	263
+cf_wc_merchants	Change in payables to merchants	€k	flow	1000	264
+cf_wc_other	Other working capital and other operating items	€k	flow	1000	265
+cf_interest_paid	Interest paid	€k	flow	1000	266
+cf_interest_received	Interest received	€k	flow	1000	267
+cf_tax_paid	Income tax paid	€k	flow	1000	268
+cf_operating	Net cash from operating activities	€k	flow	1000	269
+cf_purchase_ppe	Purchase of property, plant and equipment (as in cash flow statement, incl. POS rental terminals)	€k	flow	1000	270
+cf_purchase_intangibles	Purchase of / investment in intangible assets (incl. capitalised development)	€k	flow	1000	271
+cf_acquisitions	Acquisitions / prepaid consideration, net of cash	€k	flow	1000	272
+cf_other_investing	Other investing	€k	flow	1000	273
+cf_investing	Net cash from investing activities	€k	flow	1000	274
+cf_lease_payments	Repayment of lease liabilities (principal + interest if shown together)	€k	flow	1000	275
+cf_borrowings	Proceeds from / repayment of borrowings (net)	€k	flow	1000	276
+cf_share_issuance	Proceeds from issue of shares / exercise of options	€k	flow	1000	277
+cf_dividends	Dividends paid	€k	flow	1000	278
+cf_treasury	Purchase / sale of treasury shares	€k	flow	1000	279
+cf_other_financing	Other financing	€k	flow	1000	280
+cf_financing	Net cash from financing activities	€k	flow	1000	281
+cf_net_change	Net change in cash and cash equivalents	€k	flow	1000	282
+cf_fx	Effect of exchange rate changes on cash	€k	flow	1000	283
+cf_cash_open	Cash and cash equivalents at start of period	€k	stock	1000	284
+cf_cash_close	Cash and cash equivalents at end of period	€k	stock	1000	285
+eps_basic	Earnings per share, basic	€/sh	ratio	1	288
+eps_diluted	Earnings per share, diluted	€/sh	ratio	1	289
+shares_wtd_basic	Weighted average shares, basic	#	stock	1	290
+shares_wtd_diluted	Weighted average shares, diluted	#	stock	1	291
+tax_current	Income tax: current	€k	flow	1000	292
+tax_deferred	Income tax: deferred	€k	flow	1000	293
+tax_etr	Effective tax rate (as printed)	%	ratio	1	294
+rev_point_in_time	Net/gross revenue recognised at a point in time	€k	flow	1000	295
+rev_over_time	Revenue recognised over time	€k	flow	1000	296
+da_ppe	Depreciation of plant and equipment	€k	flow	1000	297
+da_rou	Depreciation of right-of-use assets	€k	flow	1000	298
+da_intangibles	Amortisation of intangible assets	€k	flow	1000	299
+oci_translation	OCI: currency translation differences	€k	flow	1000	300
+oci_total	Total comprehensive income for the period	€k	flow	1000	301
