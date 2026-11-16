@@ -15,6 +15,7 @@ for r in csv.DictReader(open(appr), delimiter='\t'):
     if (k, p) in seen: raise SystemExit(f'duplicate {k} {p}')
     seen.add((k, p))
     if k not in rows or p not in cols: raise SystemExit(f'unknown cell {k} {p}')
+    if f'{cols[p]}{rows[k]}' in d.get('formulas', {}): raise SystemExit(f'{k} {p} is a formula cell: set action to skip')
     ri, ci = rows[k] - 1, col_index(cols[p]) - 1
     stored = float(r['value_stored_unit']); old = data.get(f'{k}|{p}')
     if r['cls'] == 'restated' or old is not None:

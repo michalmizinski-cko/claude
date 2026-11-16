@@ -51,7 +51,9 @@ def main():
             uv = {'numberValue': v} if isinstance(v, int) else {'stringValue': v}
             reqs.append({'updateCells': {'range': {'sheetId': sid, 'startRowIndex': r - 1, 'endRowIndex': r, 'startColumnIndex': new_idx, 'endColumnIndex': new_idx + 1},
                                          'rows': [{'values': [{'userEnteredValue': uv}]}], 'fields': 'userEnteredValue'}})
-        reqs.append({'findReplace': {'find': r'(:\$?)' + lastc + r'(\$?\d+)', 'replacement': '${1}' + new_letter + '${2}', 'searchByRegex': True, 'includeFormulas': True, 'sheetId': sid}})
+        # Range ends that pointed at the old last column now point at the new one (plain-text replace; regex backreferences failed in the API).
+        for pre in (':$', ':'):
+            reqs.append({'findReplace': {'find': pre + lastc, 'replacement': pre + new_letter, 'searchByRegex': False, 'matchEntireCell': False, 'includeFormulas': True, 'sheetId': sid}})
         print(f'new column {new_letter} for {newp} (after {lastc}={last}); copying formulas from {src} ({srcp}); {len(reqs)} requests')
     else:
         lastc = sys.argv[sys.argv.index('--last') + 1]; label = sys.argv[sys.argv.index('--label') + 1]

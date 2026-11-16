@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""derive.py DUMP.json APPROVED.tsv KEYMAP.tsv OUT.tsv : add derived rows (status=derived) for keys that have quarterly columns:
+"""derive.py DUMP.json APPROVED.tsv KEYMAP.tsv OUT.tsv --periods P1,P2 : add derived rows (status=derived) for keys that have quarterly columns:
 Q2 = H1 - Q1 and Q4 = H2 - Q3 (flows); Q2/Q4 = half-year value (stocks); H2 = FY - H1 (flows) when FY printed and H2 missing.
 Uses stored values plus the approved rows (action write/overwrite). Prints what it derived; a human reviews before writing."""
 import sys, csv, json
 from tracker_lib import *
 dump, appr, keymap, out = sys.argv[1:5]
-d = json.load(open(dump)); data = dict(d['data']); cols = d['cols']
+only = set(sys.argv[sys.argv.index('--periods') + 1].split(',')) if '--periods' in sys.argv else None
+if only is None: raise SystemExit('pass --periods with the periods this release adds (e.g. 2026Q2,2026H1)')
+d = json.load(open(dump)); data = dict(d['data']); cols = d['cols']; rowsmap = d['rows']; formulas = d.get('formulas', {})
+def isf(k, p): return f'{cols[p]}{rowsmap[k]}' in formulas
 km = load_keymap(keymap)
 rows = list(csv.DictReader(open(appr), delimiter='\t'))
 for r in rows:
@@ -22,7 +25,7 @@ for k in sorted(haveq):
     for y in years:
         for q, h, src in ((2, 'H1', 'Q1'), (4, 'H2', 'Q3')):
             tgt = f'{y}Q{q}'
-            if tgt not in cols or get(k, tgt) is not None: continue
+            if tgt not in only or tgt not in cols or get(k, tgt) is not None or isf(k, tgt): continue
             H = get(k, f'{y}{h}')
             if H is None: continue
             if kind == 'stock':
@@ -34,7 +37,7 @@ for k in sorted(haveq):
     if km[k]['kind'] == 'flow':
         for y in years:
             tgt = f'{y}H2'
-            if tgt in cols and get(k, tgt) is None and get(k, f'{y}FY') is not None and get(k, f'{y}H1') is not None:
+            if tgt in only and tgt in cols and not isf(k, tgt) and get(k, tgt) is None and get(k, f'{y}FY') is not None and get(k, f'{y}H1') is not None:
                 new.append((k, tgt, val_out(k, get(k, f'{y}FY') - get(k, f'{y}H1')), f'derived: {y}FY less {y}H1'))
 fields = ['key', 'period', 'value', 'status', 'source', 'note', 'cls', 'stored', 'action', 'value_stored_unit']
 allrows = rows
